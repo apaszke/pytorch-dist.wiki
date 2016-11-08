@@ -6,7 +6,7 @@
 [Source code]: https://www.python.org/downloads/release/python-2712/
 [struct PyBufferProcs (line 295)]: https://fossies.org/dox/Python-2.7.12/object_8h_source.html
 
-# inspect.getmembers(memoryview(torch.IntStorage(10)))
+# Output of `inspect.getmembers(memoryview(torch.IntStorage(10)))`
 
 ## Python 2.7.12
 
