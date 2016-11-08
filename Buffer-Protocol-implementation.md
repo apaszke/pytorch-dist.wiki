@@ -6,6 +6,21 @@
 [Source code]: https://www.python.org/downloads/release/python-2712/
 [struct PyBufferProcs (line 295)]: https://fossies.org/dox/Python-2.7.12/object_8h_source.html
 
+# Resources
+
+- [PEP 3118 -- Revising the buffer protocol]
+- [An Introduction to the Python Buffer Protocol]
+- https://github.com/python/cpython/blob/2.7/Include/object.h
+- [PyObject_CheckBuffer(obj) in abstract.h]
+- [PyBufferProcs in Python 2.7.12]
+- [Format characters]
+
+[Format characters]: https://docs.python.org/3/library/struct.html#format-characters
+[PyObject_CheckBuffer(obj) in abstract.h]: https://hg.python.org/cpython/file/ee879c0ffa11/Include/abstract.h#l534
+[An Introduction to the Python Buffer Protocol]: https://jakevdp.github.io/blog/2014/05/05/introduction-to-the-python-buffer-protocol/
+[PEP 3118 -- Revising the buffer protocol]: https://www.python.org/dev/peps/pep-3118/
+[PyBufferProcs in Python 2.7.12]: https://docs.python.org/2/c-api/typeobj.html#c.PyBufferProcs
+
 # Output of `inspect.getmembers(memoryview(torch.IntStorage(10)))`
 
 ## Python 2.7.12
