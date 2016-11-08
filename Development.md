@@ -25,3 +25,7 @@ python test/test_torch.py
 # Run a very specific test from a specific file.
 python test/test_torch.py TestTorch.test_sin
 ```
+
+# Troubleshooting
+
+Sometimes a good idea is to run `pip uninstall torch` and then `python setup.py develop`.
