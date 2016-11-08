@@ -57,8 +57,6 @@
 ## Python 3.4.2
 
 ```
-In [4]: inspect.getmembers(memoryview(torch.Storage(10)))
-Out[4]: 
 [('__class__', memoryview),
  ('__delattr__',
   <method-wrapper '__delattr__' of memoryview object at 0x7ff32a7a8c00>),
