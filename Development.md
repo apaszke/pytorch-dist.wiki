@@ -29,3 +29,12 @@ python test/test_torch.py TestTorch.test_sin
 # Troubleshooting
 
 Sometimes a good idea is to run `pip uninstall torch` (I advise you to run it a few times in a row - it tends to find more and more files every time you run it) and then `python setup.py develop`.
+
+# Syncing master with upstream master
+
+```sh
+git checkout master
+git remote add upstream https://github.com/pytorch/pytorch
+git pull upstream
+git merge upstream/master
+```
