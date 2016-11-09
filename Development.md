@@ -1,3 +1,12 @@
+# Building
+
+## Use `ccache`
+
+```sh
+brew install ccache
+export CC="ccache clang"; export CXX="ccache clang++"
+```
+
 # Debugging C code fragments in PyTorch
 
 Start the debugger.
