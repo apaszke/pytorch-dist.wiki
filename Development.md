@@ -18,6 +18,10 @@ Set a break point with `b THPFloatTensor_pynew` and run Python with `r`. lldb wi
 
 Watch for the moment when torch.FloatTensor is constructed. lldb will stop in the first line of the constructor's code. Now you can use the debugger as you'd use it in a C program.
 
+# Style guide
+
+https://github.com/facebook/hhvm/blob/master/hphp/doc/coding-conventions.md
+
 # Tests
 
 You can run all tests with
