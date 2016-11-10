@@ -21,7 +21,35 @@ cp cppzmq/zmq.hpp /usr/local/include/zmq.hpp
 
 - [_Getting Started with the ZeroMQ (ØMQ) C++ Bindings_ on macOS]
 
+# Examples
+
+https://github.com/booksbyus/zguide/tree/master/examples
+
+## Build C++ examples
+
+### macOS
+
+1. Install 0MQ (see instructions above).
+2. Clone https://github.com/booksbyus/zguide.
+3. Go to `examples/C++`.
+4. Open `asyncsrv.cpp` and change `#include <zhelpers.hpp>` to `#include "zhelpers.hpp"`.
+5. Run:
+
+   ```sh
+   INCDIR=/usr/local/include/ ./build all
+   ```
+
+   I get a lot of warnings like this:
+
+   > ```
+   > clang: warning: -lzmq: 'linker' input unused
+   > clang: warning: argument unused during compilation: '-L/usr/local/Cellar/zeromq/4.1.6/lib'
+   > ```
+
+   but it doesn't seem to matter.
+
 # Miscellaneous 
+
 - [Tuning 0MQ to make it faster on your OS](http://zeromq.org/docs:tuning-zeromq)
 
 [_Getting Started with the ZeroMQ (ØMQ) C++ Bindings_ on macOS]: http://davidraleigh.io/getting-started-with-zeromq-omq/
