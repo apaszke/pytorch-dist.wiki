@@ -29,7 +29,7 @@ https://github.com/booksbyus/zguide/tree/master/examples
 
 ### macOS
 
-1. Install 0MQ (see instructions above).
+1. Install 0MQ and C++ bindings (see instructions above).
 2. Clone https://github.com/booksbyus/zguide.
 3. Go to `examples/C++`.
 4. Open `asyncsrv.cpp` and change `#include <zhelpers.hpp>` to `#include "zhelpers.hpp"`.
