@@ -38,7 +38,9 @@ git merge upstream/master
 
 # Style guide
 
-https://github.com/facebook/hhvm/blob/master/hphp/doc/coding-conventions.md
+We generally try to follow https://github.com/facebook/hhvm/blob/master/hphp/doc/coding-conventions.md but...
+
+- We do not use `m_` prefix for class private members - we just use `_` instead.
 
 # Tests
 
