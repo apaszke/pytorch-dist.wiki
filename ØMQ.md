@@ -14,7 +14,8 @@ brew install --universal zeromq
 
 ```sh
 git clone https://github.com/zeromq/cppzmq
-cp cppzmq/zmq.hpp /usr/local/include/zmq.hpp
+cp cppzmq/zmq.hpp /usr/local/include/
+cp cppzmq/zmq_addon.hpp /usr/local/include/
 ```
 
 ### Reference
