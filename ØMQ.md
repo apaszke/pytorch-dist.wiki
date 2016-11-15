@@ -54,5 +54,11 @@ https://github.com/booksbyus/zguide/tree/master/examples
 - [Tuning 0MQ to make it faster on your OS](http://zeromq.org/docs:tuning-zeromq)
 - [0MQ v4.1-stable API]
 
+## Alternatives
+
+### nanomsg
+
+It looks more promising than ZMQ to our project but [it is rather dead (link)](http://sealedabstract.com/rants/nanomsg-postmortem-and-other-stories/).
+
 [0MQ v4.1-stable API]: http://api.zeromq.org/4-1:_start
 [_Getting Started with the ZeroMQ (ØMQ) C++ Bindings_ on macOS]: http://davidraleigh.io/getting-started-with-zeromq-omq/
