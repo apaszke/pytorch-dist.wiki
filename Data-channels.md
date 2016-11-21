@@ -21,7 +21,7 @@ It is important to say that this example is **NOT** proper way of using TCP back
 
 Example program spawns 3 threads: master and 2 workers.
 
-```
+```c++
 #include "<path_to>/DataChannelTCP.hpp"
 
 #include <iostream>
@@ -79,7 +79,7 @@ int main() {
 ```
 <br>
 To start it we need to type:
-```
+```bash
 ./<compiled_program_name>
 ```
 <br>
@@ -87,7 +87,7 @@ To start it we need to type:
 
 If you setup all environment variables on all hosts you can compile and run this simple program on each of them.
 
-```
+```c++
 #include "<path_to>/DataChannelTCP.hpp"
 #include <iostream>
 
@@ -106,7 +106,7 @@ int main(int argc, char **argv) {
 ```
 <br>
 To start it we need to type on each host:
-```
+```bash
 ./<compiled_program_name>
 ```
 <br>
@@ -117,7 +117,7 @@ To start it we need to type on each host:
 
 Here is simple program which starts master and 2 workers.
 
-```
+```c++
 #include "<path_to>/DataChannelMPI.hpp"
 #include <iostream>
 
@@ -136,6 +136,6 @@ int main(int argc, char **argv) {
 ```
 <br>
 To start it we need to type:
-```
+```bash
 mpirun -n 3 <compiled_program_name>
 ```
