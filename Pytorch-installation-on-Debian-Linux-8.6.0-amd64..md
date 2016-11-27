@@ -15,5 +15,6 @@ source venv/bin/activate
 git clone https://github.com/apaszke/pytorch-dist/
 cd pytorch-dist
 pip install -r requirement.txt
-pip install .
+python setup.py build_deps
+python setup.py develop
 ```
