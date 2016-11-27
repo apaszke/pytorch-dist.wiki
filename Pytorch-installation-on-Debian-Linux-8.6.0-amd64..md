@@ -1,0 +1,19 @@
+We are going to use Python 3.
+
+```sh
+sudo apt-get update
+sudo apt-get install git build-essential cmake ccache
+sudo apt-get python3-venv python-yaml python3-dev
+
+export CC="ccache gcc"
+export CXX="ccache g++"
+export CPATH="$CPATH:/usr/
+
+pyvenv venv
+source venv/bin/activate
+
+git clone https://github.com/apaszke/pytorch-dist/
+cd pytorch-dist
+pip install -r requirement.txt
+pip install .
+```
