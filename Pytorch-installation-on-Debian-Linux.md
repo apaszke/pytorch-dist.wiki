@@ -1,6 +1,7 @@
 ```sh
 sudo apt-get update
-sudo apt-get install git build-essential python3-venv python-yaml python-dev
+sudo apt-get install git build-essential 
+sudo apt-get python3-venv python-yaml python-dev
 git clone https://github.com/apaszke/pytorch-dist/
 pyvenv venv
 source venv/bin/activate
