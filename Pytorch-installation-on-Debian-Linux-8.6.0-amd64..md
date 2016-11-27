@@ -16,8 +16,11 @@ rm zeromq-4.2.0.tar.gz
 cd zeromq-4.2.0
 ./configure
 make
-make install
+sudo make install
 cd ..
+
+git clone https://github.com/zeromq/cppzmq
+sudo cp cppzmq/*.hpp /usr/local/include/
 
 pyvenv venv
 source venv/bin/activate
