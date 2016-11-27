@@ -11,6 +11,8 @@ sudo apt-get install git build-essential
 
 ### `ccache`
 
+Skip this step. It doesn't work at the moment.
+
 ```bash
 sudo apt-get install ccache
 export CC="ccache gcc"
