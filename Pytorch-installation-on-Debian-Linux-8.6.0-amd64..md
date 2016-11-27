@@ -2,10 +2,12 @@
 
 ```sh
 sudo apt-get update
-sudo apt-get install git build-essential ccache
+sudo apt-get install git build-essential
 sudo apt-get install python3-venv python-yaml python3-dev
 sudo apt-get install mpich
 
+# Install ccache.
+sudo apt-get install ccache
 export CC="ccache gcc"
 export CXX="ccache g++"
 
