@@ -1,4 +1,4 @@
-We are going to use Python 3.
+# Python 3 installation
 
 ```sh
 sudo apt-get update
