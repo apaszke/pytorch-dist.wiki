@@ -41,7 +41,7 @@ source venv/bin/activate
 git clone https://github.com/apaszke/pytorch-dist/
 cd pytorch-dist
 export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:$HOME/pytorch-dist/torch/lib"
-pip install -r requirement.txt
-python setup.py build_deps
-sudo python setup.py develop
+pip3 install -r requirement.txt
+python3 setup.py build_deps
+sudo python3 setup.py develop
 ```
