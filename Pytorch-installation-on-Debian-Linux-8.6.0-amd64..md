@@ -65,7 +65,7 @@ sudo apt-get install mpich
 ## Set up Python
 
 ```sh
-sudo apt-get install python3-venv python3-dev python3-pip
+sudo apt-get install python3-dev python3-pip
 ```
 
 ### Set up virtual environment
