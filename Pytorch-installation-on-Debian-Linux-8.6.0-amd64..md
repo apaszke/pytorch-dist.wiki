@@ -3,7 +3,7 @@
 ```sh
 sudo apt-get update
 sudo apt-get install git build-essential
-sudo apt-get install python3-venv python3-dev
+sudo apt-get install python3-venv python3-dev python3-pip
 sudo apt-get install mpich
 
 # Install ccache.
