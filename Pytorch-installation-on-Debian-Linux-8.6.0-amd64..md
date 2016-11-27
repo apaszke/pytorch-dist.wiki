@@ -2,12 +2,22 @@
 
 ```sh
 sudo apt-get update
-sudo apt-get install git build-essential cmake ccache
+sudo apt-get install git build-essential ccache
 sudo apt-get install python3-venv python-yaml python3-dev
 sudo apt-get install mpich
 
 export CC="ccache gcc"
 export CXX="ccache g++"
+
+# Install cmake. The default one in Debian's repositories is pretty old.
+curl -O https://cmake.org/files/v3.7/cmake-3.7.0.tar.gz
+tar xf cmake-3.7.0.tar.gz
+rm cmake-3.7.0.tar.gz
+cd cmake-3.7.0
+./bootstrap
+make
+sudo make install
+cd ..
 
 # Install the most recent stable zeromq.
 curl -O https://github.com/zeromq/libzmq/releases/download/v4.2.0/zeromq-4.2.0.tar.gz
