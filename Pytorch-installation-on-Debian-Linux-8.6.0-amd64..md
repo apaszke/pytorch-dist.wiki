@@ -34,7 +34,8 @@ cd ..
 git clone https://github.com/zeromq/cppzmq
 sudo cp cppzmq/*.hpp /usr/local/include/
 
-pyvenv venv
+sudo pip3 install virtualenv
+virtualenv venv
 source venv/bin/activate
 
 git clone https://github.com/apaszke/pytorch-dist/
