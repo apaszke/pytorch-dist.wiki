@@ -8,7 +8,6 @@ sudo apt-get install mpich
 
 export CC="ccache gcc"
 export CXX="ccache g++"
-export CPATH="$CPATH:/usr/
 
 # Install the most recent stable zeromq.
 curl -O https://github.com/zeromq/libzmq/releases/download/v4.2.0/zeromq-4.2.0.tar.gz
