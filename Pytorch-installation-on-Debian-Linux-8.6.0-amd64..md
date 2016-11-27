@@ -42,5 +42,5 @@ cd pytorch-dist
 export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:$HOME/pytorch-dist/torch/lib"
 pip install -r requirement.txt
 python setup.py build_deps
-python setup.py develop
+sudo python setup.py develop
 ```
