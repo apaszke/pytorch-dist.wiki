@@ -3,7 +3,8 @@
 ```sh
 sudo apt-get update
 sudo apt-get install git build-essential cmake ccache
-sudo apt-get python3-venv python-yaml python3-dev
+sudo apt-get install python3-venv python-yaml python3-dev
+sudo apt-get install mpich
 
 export CC="ccache gcc"
 export CXX="ccache g++"
