@@ -1,4 +1,4 @@
-# Using Python 3
+# Using Python 3 (Python 3.4)
 
 ## Install build dependencies
 
