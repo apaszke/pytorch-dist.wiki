@@ -36,26 +36,10 @@ cd ..
 
 ## Install THD dependencies
 
-### `ZeroMQ`
-
-#### `libzmq`
+### Asio C++ Library
 
 ```bash
-curl -O https://github.com/zeromq/libzmq/releases/download/v4.2.0/zeromq-4.2.0.tar.gz
-tar xf zeromq-4.2.0.tar.gz
-rm zeromq-4.2.0.tar.gz
-cd zeromq-4.2.0
-./configure
-make
-sudo make install
-cd ..
-```
-
-#### C++ bindings for `libzmq`
-
-```bash
-git clone https://github.com/zeromq/cppzmq
-sudo cp cppzmq/*.hpp /usr/local/include/
+apt-get install libasio-dev
 ```
 
 ### MPI implementation
