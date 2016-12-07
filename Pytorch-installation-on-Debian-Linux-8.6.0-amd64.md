@@ -39,7 +39,7 @@ cd ..
 ### Asio C++ Library
 
 ```bash
-apt-get install libasio-dev
+sudo apt-get install libasio-dev
 ```
 
 ### MPI implementation
