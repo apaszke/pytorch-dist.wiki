@@ -19,9 +19,9 @@ export CC="ccache gcc"
 export CXX="ccache g++"
 ```
 
-### `cmake`
+### CMake
 
-The default `cmake` in Debian's repositories is too old.
+The default CMake version in Debian's repositories is too old.
 
 ```bash
 curl -O https://cmake.org/files/v3.7/cmake-3.7.0.tar.gz
