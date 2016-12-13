@@ -69,7 +69,7 @@ export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:$HOME/pytorch-dist/torch/lib"
 
 git clone https://github.com/apaszke/pytorch-dist/
 cd pytorch-dist
-pip3 install -r requirement.txt
+pip3 install -r requirements.txt
 python3 setup.py build_deps
 python3 setup.py develop
 ```
