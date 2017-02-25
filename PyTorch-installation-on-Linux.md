@@ -1,3 +1,8 @@
+Tested on:
+
+- Debian 8.6.0 amd64 with Python 3.4
+- Ubuntu 16.10 amd64 with Python 3.5.2
+
 # Using Python 3 (Python 3.4)
 
 ## Install build dependencies
