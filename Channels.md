@@ -1,6 +1,6 @@
 # Channels
 
-To be able to use distributed package you need to set up some env variables required to make connections between master and workers.
+To be able to use distributed package you need to set up some env variables required to establish connections between master and workers.
 
 ### Master
 
