@@ -78,5 +78,5 @@ git clone https://github.com/apaszke/pytorch-dist/
 cd pytorch-dist
 pip3 install -r requirements.txt
 python3 setup.py build_deps
-python3 setup.py develop
+WITH_DISTRIBUTED=1 python3 setup.py develop
 ```
