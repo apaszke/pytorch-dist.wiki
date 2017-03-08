@@ -29,7 +29,7 @@ The default CMake version in Debian's repositories is too old.
 Ubuntu 16.10 has version 3.5.2 and it works fine.
 
 ```bash
-curl -O https://cmake.org/files/v3.7/cmake-3.7.0.tar.gz
+wget https://cmake.org/files/v3.7/cmake-3.7.0.tar.gz
 tar xf cmake-3.7.0.tar.gz
 rm cmake-3.7.0.tar.gz
 cd cmake-3.7.0
