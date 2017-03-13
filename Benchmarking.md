@@ -8,3 +8,11 @@
 ```bash
 ./run_benchmark --world-size 2 --hosts localhost,localhost --backend tcp
 ```
+
+### Troubleshooting
+
+View currently opened ports:
+
+```bash
+netstat -lunt
+```
