@@ -27,7 +27,7 @@ Example:
     --backend tcp \
     --env ~/u/zpp/venv/bin/activate \
     --hosts localhost,localhost \
-    --max-size 21 \
+    --max-bytes 21 \
     --output /tmp/$(date +%s.%N) \
     --world-size 2
 ```
