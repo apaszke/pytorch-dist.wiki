@@ -4,6 +4,7 @@
 
 1. The world size must match the number of specified hosts.
 2. The script is run on other nodes over `ssh` so make sure that you've configured `sshd` properly.
+3. The path to files specified with `--engine` and `--venv` should be the same on every host.
 
 ```bash
 ./run_benchmark --world-size 2 --hosts localhost,localhost --backend tcp
