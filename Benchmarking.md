@@ -16,3 +16,11 @@ View currently open ports:
 ```bash
 netstat -lunt
 ```
+
+The default port is 29500 so in order to kill the processes blocking the port one can run:
+
+```bash
+ps aux | grep 29500 | grep -v grep | awk '{ print $2 }' | xargs kill -9
+```
+
+It might not work on macOS as `ps aux` might output data in different format.
