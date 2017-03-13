@@ -11,7 +11,7 @@
 
 ### Troubleshooting
 
-View currently opened ports:
+View currently open ports:
 
 ```bash
 netstat -lunt
