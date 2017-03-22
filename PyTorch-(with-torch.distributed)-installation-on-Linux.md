@@ -41,12 +41,6 @@ cd ..
 
 ## Install THD dependencies
 
-### Asio C++ Library
-
-```bash
-sudo apt-get install libasio-dev
-```
-
 ### MPI implementation
 
 ```bash
