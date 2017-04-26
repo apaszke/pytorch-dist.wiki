@@ -17,3 +17,18 @@ Worker needs little different set of environment variables:
 
 * `RANK`
 * `MASTER_ADDR` ("ip:port" or "host:port")
+
+
+***
+
+## Data Channels
+
+### Gloo
+
+To use `DataChannelGloo`:
+```
+$ cd pytorch-dist/torch/lib
+$ git clone https://github.com/facebookincubator/gloo.git
+```
+
+then just recompile `PyTorch`. Gloo should be found automatically.
