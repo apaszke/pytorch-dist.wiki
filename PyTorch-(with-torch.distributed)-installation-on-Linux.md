@@ -6,6 +6,41 @@ Tested on:
 
 # Using Python 3 (Python 3.4)
 
+## `tl;dr`
+
+```bash
+sudo apt-get update
+sudo apt-get -y install git
+sudo apt-get -y install build-essential \
+    ccache \
+    cmake \
+    mpich \
+    python3-dev \
+    python3-pip &
+git clone https://github.com/apaszke/pytorch-dist/ &
+wait
+
+cat <<EOF >> ~/.bashrc
+export CC="ccache gcc"
+export CXX="ccache g++"
+export LD_LIBRARY_PATH="$$LD_LIBRARY_PATH:$$HOME/pytorch-dist/torch/lib"
+EOF
+. ~/.bashrc
+
+sudo pip3 install virtualenv
+virtualenv venv
+source venv/bin/activate
+
+cd pytorch-dist
+pip3 install -r requirements.txt
+WITH_DISTRIBUTED=1 python setup.py build_deps
+WITH_DISTRIBUTED=1 python setup.py develop
+cd torch/lib/THD
+./build.sh
+```
+
+
+
 ## Install build dependencies
 
 ### Essentials
@@ -72,36 +107,4 @@ cd pytorch-dist
 pip3 install -r requirements.txt
 WITH_DISTRIBUTED=1 python3 setup.py build_deps
 WITH_DISTRIBUTED=1 python3 setup.py develop
-```
-
-## `tl;dr`
-
-```bash
-sudo apt-get update
-sudo apt-get -y install git
-sudo apt-get -y install build-essential \
-    ccache \
-    mpich \
-    python3-dev \
-    python3-pip &
-git clone https://github.com/apaszke/pytorch-dist/ &
-wait
-
-cat <<EOF >> ~/.bashrc
-export CC="ccache gcc"
-export CXX="ccache g++"
-export LD_LIBRARY_PATH="$$LD_LIBRARY_PATH:$$HOME/pytorch-dist/torch/lib"
-EOF
-. ~/.bashrc
-
-sudo pip3 install virtualenv
-virtualenv venv
-source venv/bin/activate
-
-cd pytorch-dist
-pip3 install -r requirements.txt
-WITH_DISTRIBUTED=1 python setup.py build_deps
-WITH_DISTRIBUTED=1 python setup.py develop
-cd torch/lib/THD
-./build.sh
 ```
