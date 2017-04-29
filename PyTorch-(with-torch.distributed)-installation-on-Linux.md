@@ -2,9 +2,9 @@ Tested on:
 
 - Debian 8.6.0 amd64 with Python 3.4
 - Ubuntu 16.10 amd64 with Python 3.5.2
-- Ubuntu 17.04 amd64
+- Ubuntu 17.04 amd64 with Python 3.5.3
 
-# Using Python 3 (Python 3.4)
+# Using Python 3
 
 ## `tl;dr`
 
