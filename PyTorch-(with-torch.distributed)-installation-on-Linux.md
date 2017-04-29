@@ -32,14 +32,15 @@ virtualenv venv
 source venv/bin/activate
 
 cd pytorch-dist
+
+git clone https://github.com/facebookincubator/gloo torch/lib/gloo
+
 pip3 install -r requirements.txt
 WITH_DISTRIBUTED=1 python setup.py build_deps
 WITH_DISTRIBUTED=1 python setup.py develop
 cd torch/lib/THD
 ./build.sh
 ```
-
-
 
 ## Install build dependencies
 
@@ -76,6 +77,13 @@ cd ..
 ```
 
 ## Install THD dependencies
+
+### Gloo
+
+```bash
+cd pytorch-dist
+git clone https://github.com/facebookincubator/gloo torch/lib/gloo
+```
 
 ### MPI implementation
 
