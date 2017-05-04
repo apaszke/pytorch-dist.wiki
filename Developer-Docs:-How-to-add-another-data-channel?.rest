@@ -45,3 +45,7 @@ We will use Gloo as an example data channel we add.
 
      .. TODO: Do I really have to?
 
+
+Links:
+
+- Commit which introduced Gloo to THD: https://github.com/apaszke/pytorch-dist/commit/8256a1f3c09ce5d5db840bda1975805d1d36dff0?diff=unified
