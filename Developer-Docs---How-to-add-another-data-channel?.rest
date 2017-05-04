@@ -1,0 +1,47 @@
+How to add another implementation of a data channel to THD?
+===========================================================
+.. TODO: How to add another data channel?
+.. TODO: How to add another implementation of a data channel?
+.. TODO: Explain why we need to update all those files (the purpose of every file below).
+
+There are a few steps required to add a new data channel implementation (back end).
+We will use Gloo as an example data channel we add.
+
+1. Register your implementation in `torch/csrc/distributed/Module.cpp`.
+
+   Add `{"gloo", THDChannelGloo}` to the `name2channel_type` map.
+
+   `"gloo"` is a string which is used to set back end.
+
+   `THDChannelGloo` is the name of an enum member to be added to `enum THDChannelType` in `torch/lib/THD/base/ChannelType.h`.
+
+2. Update `enum THDChannelType` in `torch/lib/THD/base/ChannelType.h`.
+
+   The enum member should match the name added to `name2channel_type` in `torch/csrc/distributed/Module.cpp`.
+
+3. Update `torch/lib/THD/CMakeList.txt`.
+
+   Add `FIND_PACKAGE(Gloo)` after other similar statements like `FIND_PACKAGE(MPI)`.
+
+   Append `${GLOO_INCLUDE_DIR}` to `INCLUDE_DIRECTORIES(${CMAKE_CURRENT_SOURCE_DIR})` (resulting in `INCLUDE_DIRECTORIES(${CMAKE_CURRENT_SOURCE_DIR} ${GLOO_INCLUDE_DIR})`) and similarly `${GLOO_INCLUDE_DIR}` to `TARGET_LINK_LIBRARIES(THD PRIVATE ${TH_LIBRARIES} ${THPP_LIBRARIES})`.
+
+   For more details consult CMake documentation: https://cmake.org/documentation/.
+
+4. Add the implementation to the `torch/lib/THD/base/data_channels` directory.
+
+   Every data channel should implement the interface of a generic data channel from `torch/lib/THD/base/DataChannel.hpp`.
+   .. TODO: Add a full interface a user has to implement here?
+
+   Typically, all the files implementing the data channel interface are stored inside the `torch/lib/THD/base/data_channels` directory.
+   For example  `Store.cpp`, `Store.hpp` and `GlooCache.hpp` are specific to the Gloo implementation.
+
+   .. TODO: Explain those files. Which interfaces have to be implemented in order to register a new data channel.
+
+100. Update `torch/lib/THD/base/DataChannel.cpp`.
+
+   .. TODO: Fill in this section once the reader adds their implementation.
+
+101. Update `torch/lib/build_all.sh`.
+
+     .. TODO: Do I really have to?
+
