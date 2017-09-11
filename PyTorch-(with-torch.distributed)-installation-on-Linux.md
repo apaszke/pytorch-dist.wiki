@@ -20,10 +20,10 @@ sudo apt-get -y install build-essential \
 git clone https://github.com/apaszke/pytorch-dist/ &
 wait
 
-cat <<EOF >> ~/.bashrc
+cat << 'EOF' >> ~/.bashrc
 export CC="ccache gcc"
 export CXX="ccache g++"
-export LD_LIBRARY_PATH="$$LD_LIBRARY_PATH:$$HOME/pytorch-dist/torch/lib"
+export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:$HOME/pytorch-dist/torch/lib"
 EOF
 . ~/.bashrc
 
