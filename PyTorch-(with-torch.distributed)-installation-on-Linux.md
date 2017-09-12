@@ -1,3 +1,9 @@
+# Hello! Those instructions are out-dated!
+
+**Instructions below might be significantly out-dated. If you're willing to use `torch.distributed` with PyTorch then go for the official upstream PyTorch (https://github.com/pytorch/pytorch) because this is where this package is now developed.**
+
+---
+
 Tested on:
 
 - Debian 8.6.0 amd64 with Python 3.4
